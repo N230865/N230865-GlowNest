@@ -2,6 +2,7 @@
 <head>
     <title>GlowNest</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -14,6 +15,9 @@
                 <span>GlowNest</span>
             
             </a>
+            <span class="cart-counter">
+    Cart (<span id="cart-count">0</span>)
+</span>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
@@ -57,57 +61,83 @@
 
     </section>
     
+<!-- About Section -->
 <section class="about" id="about">
 
     <div class="about-container">
 
-        <!-- Our Story -->
-        <div class="about-story">
-            <p class="section-label">Get To Know Us</p>
-
-            <h2>Our Story</h2>
-
-            <p>
-                GlowNest is a handmade jewellery brand created
-                to celebrate beauty, creativity and individuality.
-                Every piece is carefully designed with love and
-                attention to detail. From elegant pearl earrings
-                to charming bracelets, we bring you accessories
-                that make every moment special.
-            </p>
+        <!-- About Image -->
+        <div class="about-image">
+            <img src="images/aboutsectionimage.jpeg"
+                 alt="Woman wearing elegant handmade jewellery">
         </div>
 
-        <!-- Why Choose Us and How It Works -->
-        <div class="about-details">
+        <!-- Our Story -->
+        <div class="about-story">
+            <p class="section-label">GET TO KNOW US</p>
+            <h2>About GlowNest</h2>
 
-            <div class="why-choose">
-                <h3>Why Choose GlowNest?</h3>
+            <p>
+                We believe jewellery is more than an accessory.
+                It is a way to express yourself. Our handmade
+                pieces are crafted with love, creativity and care.
+            </p>
 
-                <ul>
-                    <li>Beautiful handmade designs</li>
-                    <li>Affordable prices for everyone</li>
-                    <li>Unique and creative collections</li>
-                    <li>Carefully crafted with love</li>
-                    <li>Perfect gifts for special occasions</li>
-                </ul>
-            </div>
+            <a href="#products" class="about-btn">Learn More →</a>
+        </div>
 
-            <div class="how-it-works">
-                <h3>How It Works</h3>
+        <!-- Why Choose Us -->
+        <div class="why-choose">
+            <h3>Why Choose Us?</h3>
+            <ul>
+                <li>Premium handmade quality</li>
+                <li>Affordable and stylish designs</li>
+                <li>Unique and creative collections</li>
+                <li>Perfect for gifting</li>
+            </ul>
+        </div>
 
-                <ol>
-                    <li>Explore our beautiful jewellery collection.</li>
-                    <li>Choose your favourite pieces and add them to your cart.</li>
-                    <li>Send your order enquiry through our contact form.</li>
-                    <li>We will get in touch with you about your order.</li>
-                </ol>
-            </div>
-
+        <!-- How It Works -->
+        <div class="how-it-works">
+            <h3>How It Works?</h3>
+            <ol>
+                <li>Browse our collection.</li>
+                <li>Choose your favourite jewellery.</li>
+                <li>Add items to your cart.</li>
+                <li>Send your order enquiry.</li>
+            </ol>
         </div>
 
     </div>
 
 </section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+
+    <div class="products-container">
+
+        <p class="section-label">DISCOVER OUR BEAUTIFUL DESIGNS</p>
+
+        <h2>✿ Our Collection ✿</h2>
+
+        <p class="products-intro">
+            Beautifully handcrafted jewellery to make
+            every moment special.
+        </p>
+
+        <!-- Products will be added using JavaScript -->
+        <div class="product-grid" id="product-grid">
+
+        </div>
+
+        <p id="cart-message" class="cart-message"></p>
+
+    </div>
+
+</section>
+
+
 
         
     
