@@ -334,7 +334,7 @@ body {
 /* Products Section */
 .products {
     width: 100%;
-    padding: 65px 6%;
+    padding: 65px 6% 20px;
     background-color: var(--background);
     text-align: center;
 }
@@ -467,5 +467,142 @@ body {
         height: 230px;
     }
 }
+
+/* Pricing Section */
+.pricing {
+    width: 100%;
+    padding: 15px 8% 45px;
+    background-color: var(--background);
+    text-align: center;
+}
+
+.pricing-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pricing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.pricing-intro {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Table Container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(73, 51, 47, 0.08);
+}
+
+
+/* Pricing Plans Section */
+.pricing {
+    width: 100%;
+    padding: 45px 8%;
+    background-color: var(--background);
+    text-align: center;
+}
+
+.pricing-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.pricing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+/* Pricing Table */
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF9F3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(73, 51, 47, 0.10);
+}
+
+.pricing-table caption {
+    padding: 10px;
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.pricing-table th {
+    background-color: #A96845;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pricing-table td {
+    padding: 13px;
+    font-size: 14px;
+    border: 1px solid #E8C6AD;
+}
+
+.pricing-table tbody tr:hover {
+    background-color: var(--section-bg);
+    transition: 0.3s ease;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .pricing {
+        padding: 40px 5%;
+    }
+
+    .pricing h2 {
+        font-size: 26px;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+        padding: 10px 6px;
+        font-size: 11px;
+    }
+}
+
+/* Final spacing correction */
+.products {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.products-container {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.product-grid {
+    margin-bottom: 0 !important;
+}
+
+.cart-message {
+    height: 0 !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.pricing {
+    padding-top: 10px !important;
+    margin-top: 0 !important;
+}
+
+
 
 
