@@ -178,37 +178,87 @@
 
 </section>
 
-<!-- Find Us Section -->
-<section class="find-us" id="find-us">
 
-    <div class="find-container">
+<div class="contact-row">
 
-        <p class="section-label">COME VISIT US</p>
+    <!-- Find Us -->
+    <section class="find-us" id="find-us">
+        <div class="find-container">
+            <p class="section-label">COME VISIT US</p>
+            <h2>✿ Find Us</h2>
+            <p class="find-description">
+                Visit our store or explore us online!
+            </p>
 
-        <h2>✿ Find Us</h2>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=India&output=embed"
+                    title="GlowNest location map"
+                    loading="lazy">
+                </iframe>
+            </div>
 
-        <p class="find-description">
-            Visit our store or explore us online!
-        </p>
-
-        <div class="map-container">
-            <iframe
-                src="https://www.google.com/maps?q=India&output=embed"
-                title="GlowNest location map"
-                loading="lazy">
-            </iframe>
+            <a class="map-link"
+               href="https://www.google.com/maps/search/?api=1&query=handmade+jewellery+stores"
+               target="_blank" rel="noopener">
+                View on Google Maps →
+            </a>
         </div>
+    </section>
 
-        <a class="map-link"
-           href="https://www.google.com/maps/search/?api=1&query=handmade+jewellery+stores"
-           target="_blank"
-           rel="noopener">
-            View on Google Maps →
-        </a>
+    <!-- Follow Us -->
+    <section class="follow-us" id="follow-us">
+        <div class="follow-container">
+            <p class="section-label">STAY CONNECTED</p>
+            <h2>Follow Us</h2>
+            <p class="follow-description">Let's stay connected!</p>
 
-    </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                <a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+            </div>
 
-</section>
+            <p class="social-message">
+                Beautiful moments deserve to be shared ♡
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section class="contact-us" id="contact">
+        <div class="contact-container">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>✿ Contact Us</h2>
+            <p class="contact-description">
+                Have a question? We'd love to hear from you!
+            </p>
+
+            <form id="contact-form" novalidate>
+                <label for="customer-name">Your Name</label>
+                <input type="text" id="customer-name" placeholder="Enter your name">
+                <small id="name-error" class="error-message"></small>
+
+                <label for="customer-email">Your Email</label>
+                <input type="email" id="customer-email" placeholder="Enter your email">
+                <small id="email-error" class="error-message"></small>
+
+                <label for="customer-message">Your Message</label>
+                <textarea id="customer-message" rows="4" placeholder="Write your message"></textarea>
+                <small id="message-error" class="error-message"></small>
+
+                <button type="submit" class="send-btn">Send Message →</button>
+                <p id="form-success" class="form-success"></p>
+            </form>
+
+            <p class="email-link">
+                Or email us:
+                <a href="mailto:glownest@example.com">glownest@gmail.com</a>
+            </p>
+        </div>
+    </section>
+
+</div>
 
 
 

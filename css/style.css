@@ -670,6 +670,263 @@ body {
     }
 }
 
+/* Follow Us Section */
+.follow-us {
+    width: 100%;
+    padding: 45px 8%;
+    background-color: var(--background);
+    text-align: center;
+}
+
+.follow-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.follow-us h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--text);
+    margin: 10px 0;
+}
+
+.follow-description {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Social Media Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--text);
+    transform: translateY(-5px);
+}
+
+.social-message {
+    margin-top: 25px;
+    color: var(--primary);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .follow-us {
+        padding: 40px 6%;
+    }
+
+    .social-links {
+        gap: 12px;
+    }
+}
+
+
+
+
+
+.map-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+/* Follow Us */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    background: var(--primary);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--text);
+    transform: translateY(-3px);
+}
+
+.social-message {
+    color: var(--primary);
+    font-style: italic;
+    margin-top: 25px;
+}
+
+/* Contact Us Below */
+.contact-us {
+    width: 100%;
+    padding: 50px 8%;
+    background: var(--section-bg);
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 700px;
+    margin: auto;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    font-family: inherit;
+    background: var(--background);
+    color: var(--text);
+}
+
+.send-btn {
+    padding: 13px;
+    border: none;
+    border-radius: 30px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+.email-link {
+    margin-top: 20px;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .contact-row {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+    }
+
+    .map-container {
+        height: 230px;
+    }
+}
+
+/* FORCE ALL THREE SECTIONS INTO ONE ROW */
+.contact-row {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 25px !important;
+    padding: 50px 3% !important;
+    align-items: start !important;
+}
+
+.contact-row > .find-us,
+.contact-row > .follow-us,
+.contact-row > .contact-us {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 15px !important;
+    text-align: center;
+}
+
+.contact-row .map-container {
+    width: 100%;
+}
+
+.contact-row .social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.contact-row #contact-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* Stack only on small screens */
+@media (max-width: 600px) {
+    .contact-row {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.contact-row {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 25px;
+    width: 100%;
+    padding: 50px 3%;
+    align-items: start;
+}
+
+.contact-row > section {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 15px;
+}
+
+.contact-row .map-container {
+    width: 100%;
+    height: 220px;
+}
+
+.contact-row .map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.contact-row #contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-row #contact-form input,
+.contact-row #contact-form textarea {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .contact-row {
+        grid-template-columns: 1fr !important;
+    }
+}
 
 
 
